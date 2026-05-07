@@ -1,0 +1,3 @@
+<div>
+    <!-- Auth/ForgotPassword -->
+</div>
